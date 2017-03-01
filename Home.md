@@ -6,16 +6,16 @@
 
 ### 自动
 手动前往探索地图，运行`python auto.py`
-可带参数-d -c -t -l
+ - 可带参数-d -c -t -l
 
 ### 刷探索
 手动前往探索地图，运行`python explore.py`
-可带参数-d -c -t
+ - 可带参数-d -c -t
 
 ### 刷组队
 两人都在组队中之后，队员运行`python group.py`，队长运行`python group.py -l`
-可带参数-d -l
+ - 可带参数-d -l
 
 ### 刷结界
 手动前往探索地图，运行代码，如`python break.py`
-可带参数-d -l -t -a
+ - 可带参数-d -l -t -a
