@@ -17,5 +17,5 @@
  - 可带参数-d -l
 
 ### 刷结界
-手动前往探索地图，运行代码，如`python break.py`
+手动前往探索地图，运行`python break.py`
  - 可带参数-d -l -t -a
