@@ -1,20 +1,21 @@
 ### 使用方法
+1. 运行`python config.py` 保存常用配置，优先级：手动参数 > config > 默认参数
 1. iOS真机连接后需先运行`python start_ios.py`
 1. 然后iOS与安卓操作相同
 
+
+### 自动
+手动前往探索地图，运行`python auto.py`
+可带参数-d -c -t -l
+
 ### 刷探索
-手动前往探索地图，运行代码，如`python explore.py -d ios -t 10 -c 17`
-  - `-d`可选`ios`或`android`
-  - `-t`为刷的次数，整数即可，体力不足或出现石距会自动停止
-  - `-c`为章节编号，1到18的整数
+手动前往探索地图，运行`python explore.py`
+可带参数-d -c -t
 
 ### 刷组队
-两人都在组队中之后，运行代码，如`python group.py -d ios -l y`
-  - `-d`可选`ios`或`android`
-  - `-l`为是否是队长，可选`y`或`n`
+两人都在组队中之后，队员运行`python group.py`，队长运行`python group.py -l`
+可带参数-d -l
 
-### 刷阴阳寮结界
-手动前往探索地图，运行代码，如`python break.py -d ios -t 2.5 -l 5`
-  - `-d`可选`ios`或`android`
-  - `-t`为刷的时长，以小时为单位，可带小数
-  - `-l`为目标等级，为`5`则表示刷`50`级以下，可选1到7的整数
+### 刷结界
+手动前往探索地图，运行代码，如`python break.py`
+可带参数-d -l -t -a
